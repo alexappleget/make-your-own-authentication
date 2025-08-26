@@ -1,5 +1,29 @@
 # Rolling Your Own Authentication in Javascript
 
+### Table of Contents
+
+- [Overview](#overview)
+- [1. Hashing and Salting Passwords](#1-hashing-and-salting-passwords)
+  - [Why Salt and Hash?](#why-salt-and-hash)
+  - [Example: Salting and Hashing a Password on Sign-Up](#example-salting-and-hashing-a-password-on-sign-up-nodejs--express--prisma)
+  - [Example: Verifying a Password on Sign-In](#example-verifying-a-password-on-sign-in)
+- [2. JSON Web Tokens (JWT)](#2-json-web-tokens-jwt)
+  - [What is a JWT?](#what-is-a-jwt)
+  - [JWT Secret](#jwt-secret)
+  - [Example: Sign-In with JWT](#example-sign-in-with-jwt-nodejs--express--prisma)
+  - [Why JWT Alone Isn't Enough](#why-jwt-alone-isnt-enough)
+  - [Storing JWT in httpOnly Cookie](#storing-jwt-in-httponly-cookie)
+  - [Reading the JWT from Cookies on the Backend](#reading-the-jwt-from-cookies-on-the-backend)
+  - [Frontend Usage](#frontend-usage)
+- [3. Refresh Tokens](#3-refresh-tokens)
+  - [How Refresh Tokens Work](#how-refresh-tokens-work)
+  - [Example: Sign-In with Refresh Token](#example-sign-in-with-refresh-token)
+  - [Example: Session Verification](#example-session-verification)
+  - [Example Refresh Token Handler](#example-refresh-token-handler)
+  - [Security Benefits of This Approach](#security-benefits-of-this-approach)
+  - [Sign-Out Implementation](#sign-out-implementation)
+- [Conclusion](#conclusion)
+
 ## Overview
 
 This guide explains how to build a secure authentication system from scratch using:
@@ -596,3 +620,4 @@ You now have a complete, secure authentication system that includes:
 - **XSS protection** through httpOnly cookies
 
 This approach provides both security and user experience, following industry best practices for web authentication.
+
